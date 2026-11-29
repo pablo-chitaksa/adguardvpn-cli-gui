@@ -10,13 +10,15 @@
 
 **You can watch how to install adguardvpn-cli at original repository: https://github.com/AdguardTeam/AdGuardVPNCLI**
 
-Download repo from github with site or git: 
+Execute in your terminal:
 
-`git clone https://github.com/pablo-chitaksa/adguardvpn-cli-gui/edit/main/README.md`
+`curl -fsSL https://raw.githubusercontent.com/pablo-chitaksa/adguardvpn-cli-gui/main/install.sh | sh`
 
-Execute main file with terminal:
+To execute the program write in the terminal:
+`adguardvpn-cli-gui`
 
-`python3 main.py`
+To uninstall it write:
+`curl -fsSL https://raw.githubusercontent.com/pablo-chitaksa/adguardvpn-cli-gui/main/uninstall.sh | sh`
 
 Click the 'Connect' button and enter your sudo password in terminal.
 </p>
